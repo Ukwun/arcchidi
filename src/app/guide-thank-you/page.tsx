@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Guide request received | Arc. Chidi Ndubuisi",
+  title: "Guide request received | Buildscope",
   robots: { index: false, follow: true },
 };
 

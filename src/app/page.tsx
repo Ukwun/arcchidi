@@ -618,8 +618,10 @@ export default function Home() {
             Chat on WhatsApp <span aria-hidden="true">↗</span>
           </a>
           <p className={styles.responseNote}>
-            four details are required to get started. If your project is above
+            Four details plus consent are required.
+            {/*
             ₦150M, say so in the budget field for priority founder review.
+            */}
           </p>
         </div>
 

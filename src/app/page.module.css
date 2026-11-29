@@ -458,6 +458,7 @@
 .hero h1,
 .practice h2,
 .sectionHeading h2,
+.audienceIntro h2,
 .challenge h2,
 .packagesHeading h3,
 .smartCopy h2,
@@ -699,6 +700,10 @@
   letter-spacing: -0.025em;
   line-height: 0.98;
   text-wrap: balance;
+}
+
+.audienceIntro h2 {
+  margin-top: 0.85rem;
 }
 
 .promiseGrid {

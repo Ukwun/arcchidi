@@ -151,7 +151,7 @@ export const projects: Project[] = [
     type: "6-bedroom luxurious duplex",
     status: "in-progress",
     statusLabel: "Under construction",
-    summary: "6-bedroom luxurious duplex",
+    summary: "Design visualization and construction progress shown",
     projectValue: "Not published",
     images: [
       {
