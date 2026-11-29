@@ -41,8 +41,8 @@ export const projects: Project[] = [
       {
         src: "/images/grand-villa-construction.jpg",
         alt: "Grand Villa Retreat under construction",
-        width: 614,
-        height: 309,
+        width: 1080,
+        height: 486,
         label: "Under construction",
       },
     ],
