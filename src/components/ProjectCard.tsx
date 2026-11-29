@@ -33,16 +33,18 @@ export function ProjectCard({
         >
           {project.images.length > 0 ? project.images.map((image) => (
             <figure className={styles.figure} key={image.src}>
-              <Image
-                src={image.src}
-                alt={image.alt}
-                fill
-                sizes={
-                  featured
-                    ? "(min-width: 1000px) 50vw, 100vw"
-                    : "(min-width: 1000px) 32vw, (min-width: 650px) 50vw, 100vw"
-                }
-              />
+              <div className={styles.imageFrame}>
+                <Image
+                  src={image.src}
+                  alt={image.alt}
+                  fill
+                  sizes={
+                    featured
+                      ? "(min-width: 1000px) 50vw, 100vw"
+                      : "(min-width: 1000px) 32vw, (min-width: 650px) 50vw, 100vw"
+                  }
+                />
+              </div>
               <figcaption>{image.label}</figcaption>
             </figure>
           )) : (

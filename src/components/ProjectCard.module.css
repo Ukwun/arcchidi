@@ -32,38 +32,38 @@
 }
 
 .figure {
-  position: relative;
-  overflow: hidden;
-  aspect-ratio: 1.18;
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
   background: #e7e4dc;
 }
 
-.singleImage .figure {
+.imageFrame {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 1.18;
+}
+
+.singleImage .imageFrame {
   aspect-ratio: 1.65;
 }
 
-.figure img {
+.imageFrame img {
   width: 100%;
   height: 100%;
   object-fit: cover;
   transition: transform 450ms cubic-bezier(0.2, 0.65, 0.3, 1);
 }
 
-.cardLink:hover .figure img,
-.cardLink:focus-visible .figure img {
+.cardLink:hover .imageFrame img,
+.cardLink:focus-visible .imageFrame img {
   transform: scale(1.035);
 }
 
 .figure figcaption {
-  position: absolute;
-  right: 0.65rem;
-  bottom: 0.65rem;
-  left: 0.65rem;
-  width: fit-content;
-  max-width: calc(100% - 1.3rem);
-  padding: 0.28rem 0.48rem;
+  padding: 0.55rem 0.7rem;
   color: var(--color-charcoal);
-  background: rgba(245, 243, 238, 0.94);
+  background: #fff;
   font-size: 14px;
   font-weight: 600;
   line-height: 1.35;
@@ -130,7 +130,7 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .figure img {
+  .imageFrame img {
     transition: none;
   }
 }

@@ -166,7 +166,7 @@ export const projects: Project[] = [
         alt: "Verdencia Court 6-bedroom luxurious duplex under construction",
         width: 1080,
         height: 607,
-        label: "Construction progress photo",
+        label: "Approx. ₦170M, Construction value",
       },
     ],
   },
