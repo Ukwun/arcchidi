@@ -155,7 +155,7 @@ export default function Home() {
             </a>
           </div>
           <p className={styles.credentials}>
-            ARCON-registered architect · IPMP-certified project manager
+            ARCON-registered architect · IPMP-certified project managers
             · 14+ years in design-build practice
           </p>
         </div>
