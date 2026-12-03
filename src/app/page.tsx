@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { NetlifyFormEnhancer } from "@/components/NetlifyFormEnhancer";
 import { ProjectCard } from "@/components/ProjectCard";
 import { projects } from "@/data/projects";
 import styles from "./page.module.css";
@@ -133,7 +134,9 @@ const featuredImage =
 
 export default function Home() {
   return (
-    <main id="main-content">
+    <>
+      <NetlifyFormEnhancer />
+      <main id="main-content">
       <section className={styles.hero} aria-labelledby="hero-title">
         <div className={styles.heroCopy} data-reveal>
           <p className={styles.eyebrow}>Architect-led design &amp; build · Nigeria</p>
@@ -573,10 +576,12 @@ export default function Home() {
           className={styles.guideForm}
           data-netlify="true"
           method="POST"
+          {...netlifyHoneypotAttributes}
           name="guide-request"
         >
           <input type="hidden" name="form-name" value="guide-request" />
           <input type="hidden" name="guide" value="before-you-build" />
+          <input type="hidden" name="subject" value="New Buildscope guide request" />
           <div className={styles.honeypot} aria-hidden="true">
             <label htmlFor="guide-bot-field">
               Leave this field empty
@@ -638,6 +643,11 @@ export default function Home() {
             type="hidden"
             name="form-name"
             value="project-enquiry"
+          />
+          <input
+            type="hidden"
+            name="subject"
+            value="New Buildscope project enquiry"
           />
           <div className={styles.honeypot} aria-hidden="true">
             <label htmlFor="bot-field">
@@ -794,6 +804,7 @@ export default function Home() {
           </div>
         </form>
       </section>
-    </main>
+      </main>
+    </>
   );
 }
