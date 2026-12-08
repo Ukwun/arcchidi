@@ -15,7 +15,9 @@ function encodeForm(form: HTMLFormElement) {
 export function NetlifyFormEnhancer() {
   useEffect(() => {
     const forms = Array.from(
-      document.querySelectorAll<HTMLFormElement>('form[data-netlify="true"]'),
+      document.querySelectorAll<HTMLFormElement>(
+        'form[data-netlify="true"], form[name="project-enquiry"], form[name="guide-request"]',
+      ),
     );
 
     const cleanups = forms.map((form) => {
@@ -37,7 +39,8 @@ export function NetlifyFormEnhancer() {
             body: encodeForm(form),
           });
           if (!response.ok) throw new Error(`Netlify returned ${response.status}`);
-          window.location.assign(form.getAttribute("action") || "/thank-you");
+          const destination = form.getAttribute("action") || "/thank-you";
+          window.location.href = new URL(destination, window.location.origin).href;
         } catch {
           const error = document.createElement("p");
           error.setAttribute("data-form-error", "true");
