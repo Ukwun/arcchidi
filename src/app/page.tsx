@@ -155,8 +155,9 @@ export default function Home() {
             </a>
           </div>
           <p className={styles.credentials}>
-            ARCON-registered architects · IPMP-certified project managers
-            · 14+ years in design-build practice
+            ARCON-registered architects · COREN-registered engineers ·
+            CORBON-registered builders · QSRBN-registered quantity surveyors ·
+            IPMP-certified project managers · 14+ years in design-build practice
           </p>
         </div>
 
@@ -550,9 +551,9 @@ export default function Home() {
             attention to detail and a project manager&apos;s focus on delivery.
           </p>
           <ul className={styles.credentialsList}>
+            <li>ARCON-registered architect</li>
             <li>IPMP-certified project manager</li>
-            <li>MSc Passive Solar Design, University of Nigeria (Enugu Campus)</li>
-            <li>Academic staff, Department of Architecture, Federal University of Lafia</li>
+            <li>MSc Passive Solar Design (with climate-responsive design knowledge)</li>
             <li>14+ years in design-build practice</li>
           </ul>
           <p className={styles.profileQuote}>
